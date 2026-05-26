@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAAGRAM — Family Chat</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <script src="js/theme.js"></script>
+  <div class="app chat-page">
+
+    <!-- Header chat -->
+    <header class="chat-header">
+      <a class="chat-back" href="families.html" aria-label="Retour">←</a>
+
+      <div class="chat-head-left">
+        <div class="chat-avatar" id="familyAvatar"></div>
+        <div class="chat-head-meta">
+          <div class="chat-title" id="familyName">family</div>
+          <div class="chat-sub" id="familyStatus">Active il y a 11 min</div>
+        </div>
+      </div>
+
+      <div class="chat-actions">
+        <button class="chat-icon" id="changeNameBtn" type="button" title="Changer de nom"> ✏️
+        </button>
+        <button class="chat-icon" type="button" aria-label="Appeler">📞</button>
+        <button class="chat-icon" type="button" aria-label="Vidéo">🎥</button>
+      </div>
+    </header>
+
+    <!-- Messages -->
+    <main class="chat-body">
+      <div class="chat-date" id="chatDate">Nov 30, 2023, 9:41 AM</div>
+      <div id="messages" class="chat-messages"></div>
+    </main>
+
+    <!-- Input -->
+    <footer class="chat-inputbar">
+      <input id="msgInput" class="chat-input" placeholder="Message..." autocomplete="off" />
+      <button id="sendBtn" class="chat-send" type="button">➤</button>
+    </footer>
+
+  </div>
+
+  <script src="js/family_chat.js"></script>
+</body>
+</html>

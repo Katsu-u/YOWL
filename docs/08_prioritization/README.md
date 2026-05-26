@@ -1,0 +1,1 @@
+Contient une matrice MoSCoW afin de justifier nos choix ainsi qu'une description du MVP.

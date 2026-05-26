@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1769681080418_41d652d6597c",
+    "name": "Famille Houssein",
+    "members": [
+      "Corentin",
+      "Mélina",
+      "Titouan",
+      "Ronan"
+    ],
+    "color": "#5beb1e",
+    "createdAt": 1769681080418,
+    "messages": [
+      {
+        "id": "1769688967644_3bd2a6799e458",
+        "author": "COCO",
+        "text": "Hey",
+        "deviceId": "1769678561171_b01c41f5abbff8",
+        "createdAt": 1769688967644
+      },
+      {
+        "id": "1769688985527_b3000b7f3b053",
+        "author": "Mel",
+        "text": "Salut",
+        "deviceId": "1769678561171_b01c41f5abbff8",
+        "createdAt": 1769688985527
+      }
+    ],
+    "lastMessageAt": 1769688985527
+  },
+  {
+    "id": "1769684003770_711a8516803d4",
+    "name": "Famille Chiron",
+    "members": [
+      "Alessio",
+      "Giulia",
+      "Luka"
+    ],
+    "color": "#eb1e1e",
+    "createdAt": 1769684003770,
+    "messages": [
+      {
+        "id": "1769688177997_9e0ab5cd58029",
+        "author": "Alessio",
+        "text": "salut la famille",
+        "deviceId": "1769678561171_b01c41f5abbff8",
+        "createdAt": 1769688177997
+      },
+      {
+        "id": "1769688955913_e7ab58c368bdb",
+        "author": "Giulia",
+        "text": "Hey",
+        "deviceId": "1769678561171_b01c41f5abbff8",
+        "createdAt": 1769688955913
+      }
+    ],
+    "lastMessageAt": 1769688955913
+  }
+]

@@ -1,0 +1,1 @@
+Contient des wireframes, c'est à dire un lien Figma vers les premiers visuels afin de se focaliser sur les fonctionnalités potentielles du projet

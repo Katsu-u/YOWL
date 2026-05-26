@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAAGRAM — Add post</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <script src="js/theme.js"></script>
+  <div class="app">
+
+    <!-- ================= TOP BAR ================= -->
+    <header class="topbar">
+      <div class="row">
+        <a class="btn" href="index.html" style="padding:10px 12px;border-radius:12px;">←</a>
+        <h1 class="title" style="font-size:22px;text-align:center;flex:1;margin:0;">New post</h1>
+        <div style="width:44px;"></div>
+      </div>
+    </header>
+
+    <main class="section">
+      <form id="addPostForm" class="stack" enctype="multipart/form-data">
+
+        <label class="field">
+          <div class="label-sm">Auteur *</div>
+          <input class="input" id="postAuthor" name="author" placeholder="Ex: Amine" required />
+        </label>
+
+        <label class="field">
+          <div class="label-sm">Texte *</div>
+          <textarea class="input" id="postText" name="text" placeholder="Écris quelque chose…" rows="4" required></textarea>
+        </label>
+
+        <label class="field">
+          <div class="label-sm">Photo</div>
+          <input type="file" id="postImage" name="image" accept="image/*" />
+        </label>
+
+        <button class="btn-primary" type="submit" style="width:100%;">Publier</button>
+
+        <p id="postMsg" style="margin:10px 0 0;color:#6b6b6b;"></p>
+      </form>
+    </main>
+
+    <!-- ================= NAV BAR ================= -->
+    <nav class="nav">
+      <a href="index.html">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>
+        </svg>
+      </a>
+
+      <a href="families.html">
+        <svg viewBox="0 0 24 24">
+          <circle cx="8" cy="9" r="3"/>
+          <circle cx="16" cy="9" r="3"/>
+          <path d="M2 21c0-3 3-5 6-5"/>
+          <path d="M22 21c0-3-3-5-6-5"/>
+        </svg>
+      </a>
+
+      <a href="add.html" class="active">
+        <svg viewBox="0 0 24 24">
+          <line x1="12" y1="5" x2="12" y2="19"/>
+          <line x1="5" y1="12" x2="19" y2="12"/>
+        </svg>
+      </a>
+
+      <a href="activity.html">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 7v5l3 3"/>
+        </svg>
+      </a>
+    </nav>
+
+  </div>
+
+  <script src="js/add.js"></script>
+</body>
+</html>

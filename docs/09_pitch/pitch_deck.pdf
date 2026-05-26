@@ -1,0 +1,101 @@
+PRODUCT PITCH — DAAGRAM
+1. Problem
+
+Les réseaux sociaux généralistes actuels ne sont pas adaptés à un usage familial.
+Ils exposent les utilisateurs — en particulier les enfants et les seniors — à des contenus publics, à une surcharge d’informations et à des interfaces complexes.
+
+Les parents expriment un manque de contrôle et de confiance, tandis que les membres les moins technophiles rencontrent des difficultés d’usage.
+Il existe donc un besoin clair pour un espace numérique privé, simple et sécurisé, spécifiquement conçu pour la famille.
+
+2. Target Users
+
+Le produit s’adresse à trois profils principaux :
+
+Les parents, qui souhaitent partager et échanger avec leur famille dans un environnement sécurisé et maîtrisé.
+
+Les enfants, qui ont besoin d’une interface simple, rassurante et sans exposition à du contenu inapproprié.
+
+Les seniors, qui recherchent une application lisible, intuitive et sans complexité inutile.
+
+Le projet vise à réunir ces profils au sein d’une même plateforme, malgré leurs usages et attentes différentes.
+
+3. Concept
+
+DAAGRAM est un réseau social privé dédié exclusivement à la famille.
+Il permet de créer des groupes familiaux fermés dans lesquels les membres peuvent partager des photos, des vidéos et échanger via une messagerie dédiée.
+
+Contrairement aux réseaux sociaux traditionnels, DAAGRAM ne propose :
+
+aucun contenu public,
+
+aucun algorithme de recommandation,
+
+aucune publicité.
+
+Le concept repose sur la simplicité, la confiance et la confidentialité.
+
+4. UX Walkthrough
+
+Le parcours utilisateur principal est volontairement simple :
+
+L’utilisateur se connecte à l’application.
+
+Il accède à la liste de ses familles.
+
+Il crée une nouvelle famille ou rejoint une famille existante.
+
+Il ajoute des membres à partir de ses contacts.
+
+Il partage un contenu (photo ou vidéo) dans l’espace familial.
+
+Il échange avec les membres via la messagerie.
+
+Il consulte les activités récentes de sa famille.
+
+Chaque étape a été conçue pour limiter les frictions et garantir une compréhension immédiate, quel que soit l’âge de l’utilisateur.
+
+5. UX & Design Choices
+
+Les choix UX reposent sur plusieurs principes forts :
+
+Navigation cohérente et constante sur toutes les pages
+
+Boutons larges et explicites
+
+Hiérarchie visuelle claire
+
+Contrastes élevés pour une meilleure lisibilité
+
+Codes couleurs simples pour identifier les familles
+
+Interfaces pensées pour être accessibles aux enfants et aux seniors
+
+Ces choix ont été validés lors de tests utilisateurs menés auprès de camarades.
+
+6. MVP Scope
+
+Le MVP se concentre sur le flux utilisateur essentiel :
+
+Fonctionnalités incluses :
+
+Création d’une famille
+
+Ajout de membres
+
+Publication de photos et vidéos
+
+Messagerie familiale
+
+Fil d’activités
+
+Fonctionnalités explicitement exclues :
+
+Réseau public
+
+Algorithmes de recommandation
+
+Publicité
+
+Fonctionnalités avancées de personnalisation
+
+Ce périmètre volontairement restreint permet de valider l’idée principale avec un produit fonctionnel et cohérent.

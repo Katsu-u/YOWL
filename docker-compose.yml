@@ -1,0 +1,11 @@
+services:
+  api:
+    build: ./mvp/server
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./mvp:/app/mvp
+      - ./mvp/server/data:/app/data
+      - ./mvp/server/uploads:/app/uploads
+    environment:
+      - PORT=3000

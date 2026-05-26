@@ -1,0 +1,1 @@
+Contient une description d'un scénario d'utilisation pas à pas du projet, en incluant des points de friction et des opportunités

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1769687217551_0b8aa35f47d5d",
+    "familyId": "1769681080418_41d652d6597c",
+    "author": "Corentin",
+    "text": "Coucou",
+    "deviceId": "1769678561171_b01c41f5abbff8",
+    "createdAt": 1769687217551
+  },
+  {
+    "id": "1769687531066_c5798897d19cf",
+    "familyId": "1769681080418_41d652d6597c",
+    "author": "Corentin",
+    "text": "Ça va ?",
+    "deviceId": "1769678561171_b01c41f5abbff8",
+    "createdAt": 1769687531066
+  }
+]

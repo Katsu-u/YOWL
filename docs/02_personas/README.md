@@ -1,0 +1,1 @@
+Contient les personas, avec un but, des motivations, des comportements différents et des points clés sur lesquels travailler

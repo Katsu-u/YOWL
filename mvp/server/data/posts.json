@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1769683208642_4d4ea503804",
+    "author": "Amine",
+    "text": "Ray Charles",
+    "imageUrl": "/uploads/1769683208636-a9a0459573e24.jpg",
+    "likes": 1,
+    "likedBy": [
+      "1769678561171_b01c41f5abbff8"
+    ],
+    "comments": 2,
+    "commentsList": [
+      {
+        "id": "1769687580883_3dd970d7083dd",
+        "author": "Anonyme",
+        "text": "J'adore",
+        "createdAt": 1769687580883
+      },
+      {
+        "id": "1769688159076_592eb0c405ee",
+        "author": "Anonyme",
+        "text": "King",
+        "createdAt": 1769688159076
+      }
+    ],
+    "createdAt": 1769683208642
+  },
+  {
+    "id": "1769684061864_01f1cc55c2126",
+    "author": "Sofia",
+    "text": "Top",
+    "imageUrl": "/uploads/1769684061860-5a0a55ee7d895.jpg",
+    "likes": 1,
+    "likedBy": [
+      "1769678561171_b01c41f5abbff8"
+    ],
+    "comments": 2,
+    "commentsList": [
+      {
+        "id": "1769684100495_7f345e9a7e101",
+        "author": "Anonyme",
+        "text": "incroyable",
+        "createdAt": 1769684100495
+      },
+      {
+        "id": "1769685584899_ee11f3a35461c",
+        "author": "Anonyme",
+        "text": "pas mal",
+        "createdAt": 1769685584899
+      }
+    ],
+    "createdAt": 1769684061864
+  }
+]
